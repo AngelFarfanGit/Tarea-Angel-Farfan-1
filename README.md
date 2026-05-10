@@ -38,3 +38,18 @@ cuyo mensaje no era descriptivo ("cambios"). Los archivos
 modificados se conservaron y se volvieron a commitear con
 un mensaje que explica claramente qué cambió y por qué.
 - Rama visualizaciones: boxplot de colesterol agregado.
+
+## Historial final del proyecto
+* 9880314 (HEAD -> main) feat: Esperaba un error en README
+*   0020993 Merge branch 'feature/visualizaciones'
+|\  
+| * 66eda19 (feature/visualizaciones) docs: registrar cambio en README rama visualizaciones
+| * 1cdf88e feat: agregar boxplot de colesterol por condicion
+* | 4fef760 Esperaba error en el README
+|/  
+* 4c52092 docs: documentar correccion de historial en README
+* 44ecbbf docs: agregar resultado clave del EDA en README
+* fc033da docs: registrar historial de fase 1 en README
+* 6027553 feat: analisis exploratorio con tres visualizaciones
+* 22acc46 feat: limpieza de valores invalidos y duplicados
+* 061fc94 feat: inspeccion inicial del dataset
