@@ -31,3 +31,9 @@ cd58a89 chore: agregar notebook principal del pipeline
 a1ed5bc chore: inicializar estructura del proyecto
 ## Resultado clave
 El 45.9% de los pacientes del dataset presenta enfermedad cardíaca.
+## Decisiones del historial
+
+En la Fase 2 se usó ‘git reset HEAD~1‘ para deshacer un commit
+cuyo mensaje no era descriptivo ("cambios"). Los archivos
+modificados se conservaron y se volvieron a commitear con
+un mensaje que explica claramente qué cambió y por qué.
