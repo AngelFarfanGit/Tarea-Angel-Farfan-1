@@ -37,3 +37,4 @@ En la Fase 2 se usó ‘git reset HEAD~1‘ para deshacer un commit
 cuyo mensaje no era descriptivo ("cambios"). Los archivos
 modificados se conservaron y se volvieron a commitear con
 un mensaje que explica claramente qué cambió y por qué.
+- Rama visualizaciones: boxplot de colesterol agregado.
