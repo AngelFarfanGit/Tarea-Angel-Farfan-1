@@ -21,3 +21,11 @@ outputs/ Figuras y resúmenes generados (ignorados por Git)
 main.ipynb Notebook principal del pipeline
 README.md Descripción del proyecto
 .gitignore Archivos excluidos del control de versiones
+
+## Historial de la Fase 1
+6027553 (HEAD -> main) feat: analisis exploratorio con tres visualizaciones
+22acc46 feat: limpieza de valores invalidos y duplicados
+061fc94 feat: inspeccion inicial del dataset
+e1a89d8 feat: cargar dataset cardiovascular desde UCI
+cd58a89 chore: agregar notebook principal del pipeline
+a1ed5bc chore: inicializar estructura del proyecto
